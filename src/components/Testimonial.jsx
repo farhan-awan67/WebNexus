@@ -3,11 +3,11 @@ import clients from "../assets/clients";
 
 const Testimonial = () => {
   return (
-    <div className="p-2 my-[110px]">
+    <div className="p-2 my-[110px] bg-red-600">
       <h2 className="text-[45px] text-white font-bold text-left sm:text-center mb-[45px] leading-[45px] tracking-tight">
         Our Happy <span className="text-[#FF0080]">Customers</span>
       </h2>
-      <div className="testimonial-sec">
+      <div className="testimonial-sec bg-blue-700">
         <div className="testimonials overflow-x-auto flex gap-6 py-4 scrollbar-hidden">
           {clients.map((client, idx) => {
             return (
